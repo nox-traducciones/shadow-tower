@@ -44,3 +44,6 @@ Lo que el usuario decidió, con fecha, para no volver a discutirlo. Una regla de
   - Quedan como estaban, entre otras: ESPADA SANGRIENTA, PAR/DIS en el modo VS, ¿SALIR DEL JUEGO? / ¿SEGURO?, AJUSTAR VAIVÉN, RESERVA DER./IZQ., INSECTO ALADO, DESTELLO AZUL, CORNETISTA, OJO SALTÓN, SABLE DE TRUENO, CRUZ HÍBRIDA, DEMONIO MALDITO, ANILLO DEL ESPÍRITU MUERTO, VACÍO, ANILLO DE ALMAS OSCURAS; y en los diálogos `talk#0304` y `talk#0307`.
 - **2026-11-17** Prueba 0.9.0: «MEMORY CARD SLOT N» queda «MEMORY CARD N», sin «RANURA DE» (`stat/00#0320`, `0321`).
 - **2026-11-23** El repo pasa a la organización de GitHub de las traducciones: `nox-traducciones/shadow-tower` (antes `bmvargas-751/shadow-tower-esp`). Los enlaces viejos redirigen solos; los del repo ya apuntan a la dirección nueva.
+- **2026-11-29** Versión 1.0.0. El usuario dio por terminada la prueba en el juego (0.9.4) y la traducción, sin cambios:
+  - Se cierran los 19 puntos de PENDING (prueba en el juego, formas cortas de la 0.9.0, prueba 0.9.3 y términos del set de oro): quedan como están en la 0.9.4.
+  - Los dos puntos «Para el kit» pasan a KIT-IMPROVEMENTS.md.
