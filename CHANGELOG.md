@@ -1,5 +1,11 @@
 # Cambios
 
+## 1.0.0 — 2026-11-29
+
+Versión final: la prueba en el juego terminó.
+
+- El texto es el mismo de la 0.9.4: si ya la tienes, no hace falta cambiarla.
+
 ## 0.9.4 — 2026-11-20
 
 Versión de prueba: cuarta ronda en el juego.

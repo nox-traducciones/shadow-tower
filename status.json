@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-23",
- "status": "beta",
- "stage": "Prueba en el juego",
- "version": "0.9.4",
+ "updated": "2026-11-29",
+ "status": "finished",
+ "stage": "Terminada",
+ "version": "1.0.0",
  "lines": 2216,
  "done": 2216,
  "sections": [
@@ -83,17 +83,25 @@
   {
    "n": 7,
    "name": "Prueba en el juego",
-   "state": "in_progress",
+   "state": "done",
    "note": null
   },
   {
    "n": 8,
    "name": "Entrega",
-   "state": "in_progress",
+   "state": "done",
    "note": null
   }
  ],
  "changes": [
+  {
+   "version": "1.0.0",
+   "date": "2026-11-29",
+   "title": "Versión final: la prueba en el juego terminó.",
+   "items": [
+    "El texto es el mismo de la 0.9.4: si ya la tienes, no hace falta cambiarla."
+   ]
+  },
   {
    "version": "0.9.4",
    "date": "2026-11-20",
