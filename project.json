@@ -1,33 +1,44 @@
 {
   "title": "Shadow Tower",
   "platform": "PS1",
-  "translated_from": "Inglés oficial",
-  "owner": "FromSoftware",
   "platform_long": "PlayStation",
   "game_version": "USA (SLUS-00863)",
-  "untranslated": "Los créditos, los logos y la pantalla de título",
+  "translated_from": "Inglés",
+  "untranslated": [
+    "Créditos",
+    "Logos y pantalla de título"
+  ],
+  "owner": "FromSoftware",
   "tagline": "Un RPG en primera persona en el que bajas, piso a piso, por una torre maldita.",
-  "requirements": "Necesitas tu propia copia de Shadow Tower para PlayStation, versión USA (SLUS-00863), en una imagen .bin de una sola pista. Si la tienes en otro formato (.chd, .iso, .pbp), conviértela primero a .bin/.cue.",
+  "requirements": [
+    "Copia propia de Shadow Tower para PlayStation, versión USA (`SLUS-00863`).",
+    "Imagen `.bin` de una sola pista (si la tienes en `.chd`, `.iso` o `.pbp`, conviértela primero a `.bin`/`.cue`)."
+  ],
   "install": [
     {
       "system": "Windows",
       "steps": [
-        "Descarga el .zip de la [última versión](https://github.com/nox-traducciones/shadow-tower/releases/latest) y descomprímelo.",
-        "Abre Delta Patcher o xdelta UI. En **Original**, elige tu .bin; en **Patch**, el .xdelta del paquete.",
-        "Guarda el resultado como «shadow-tower-esp.bin» y ábrelo en tu emulador (probado en DuckStation). Si pide un .cue, copia el de tu juego y cambia adentro el nombre del .bin."
+        "Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/shadow-tower/releases/latest).",
+        "Abre **Delta Patcher** (o **xdelta UI**): en **Original** elige tu `.bin` y en **Patch** el `.xdelta` del paquete.",
+        "Guarda el resultado como `shadow-tower-esp.bin` y ábrelo en tu emulador (probado en DuckStation)."
+      ],
+      "notes": [
+        "Si tu emulador pide un `.cue`, copia el del juego original y cambia adentro el nombre del `.bin`."
       ]
     },
     {
-      "system": "En el navegador",
+      "system": "Navegador",
       "steps": [
-        "Abre [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) y elige tu .bin y el .xdelta del paquete.",
-        "Guarda el resultado como «shadow-tower-esp.bin»."
+        "Abre [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/).",
+        "Selecciona tu `.bin` y el archivo `.xdelta` del paquete.",
+        "Descarga y guarda el resultado como `shadow-tower-esp.bin`."
       ]
     },
     {
       "system": "Linux o macOS",
       "steps": [
-        "Descarga el .zip de la [última versión](https://github.com/nox-traducciones/shadow-tower/releases/latest), descomprímelo y, en su carpeta, con tu .bin al lado:"
+        "Descarga y descomprime el `.zip` de la [última versión](https://github.com/nox-traducciones/shadow-tower/releases/latest).",
+        "Coloca tu `.bin` en la misma carpeta y ejecuta:"
       ],
       "code": "xdelta3 -d -s \"Shadow Tower (USA).bin\" shadow-tower-esp-*.xdelta shadow-tower-esp.bin"
     }
